@@ -13,6 +13,7 @@ export const metadata: Metadata = {
   title: "Boeuf Salad Decorator - Diana Tofan",
   description:
     "A 3D web app that turns the Romanian tradition of over-decorated Christmas salads into retro holiday cards you send to Mom.",
+  alternates: { canonical: "/work/boeuf-salad-decorator" },
 }
 
 const APP = "/salata-de-boeuf/index.html"

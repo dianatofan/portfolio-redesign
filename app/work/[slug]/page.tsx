@@ -62,6 +62,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return {
     title: `${project.title} - Diana Tofan`,
     description: projectPage.description,
+    alternates: { canonical: `/work/${slug}` },
   }
 }
 

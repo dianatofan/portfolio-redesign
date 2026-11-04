@@ -12,6 +12,7 @@ export const metadata: Metadata = {
   title: "Money Jenga - Diana Tofan",
   description:
     "An iPhone budget app where every purchase pulls a block out of a tower of cash. No bank details needed. Built in SwiftUI with Claude Code.",
+  alternates: { canonical: "/work/money-jenga" },
 }
 
 export default function MoneyJengaPage() {

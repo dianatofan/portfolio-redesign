@@ -6,6 +6,7 @@ export const metadata = {
     title: "Colophon - Diana Tofan",
     description:
         "How dianatofan.net was designed and built: who did what, the decisions behind it, and the tools.",
+    alternates: { canonical: "/colophon" },
 }
 
 /*

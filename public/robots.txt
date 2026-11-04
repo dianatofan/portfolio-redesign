@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dianatofan.net/sitemap.xml
+Sitemap: https://www.dianatofan.net/sitemap.xml

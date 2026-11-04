@@ -35,11 +35,6 @@ const tools = [
 
 const roles = [
     {
-        company: "3Shape",
-        role: "Product Designer",
-        note: "New job, no learnings yet.",
-    },
-    {
         company: "Tactile Games",
         role: "Product Designer",
         note: "This role strengthened my ability to design systems, not just features. I learned how internal tools clarity directly impacts team velocity, and how to align stakeholders around complex workflows without overcomplicating solutions.",
@@ -118,8 +113,8 @@ export function About() {
                     Hi, I&apos;m Diana.
                 </h1>
                 <p className="mt-7 max-w-[640px] text-[clamp(20px,1.8vw,24px)] leading-[1.35] tracking-[-0.015em] text-pretty">
-                    Product designer at 3Shape.{" "}
-                    <span className="text-ink-meta">Ex Tactile, Google, Maersk.</span>
+                    Product designer at Tactile Games.{" "}
+                    <span className="text-ink-meta">Ex Google, Famly, Maersk.</span>
                 </p>
             </section>
 
@@ -133,7 +128,7 @@ export function About() {
                         </p>
                         <p className={introParagraph}>
                             {
-                                "I've worked across gaming, big tech, SaaS and logistics. Along the way, I realised I care most about products that have a real, positive impact on people's lives, which is what brought me to healthcare."
+                                "I've worked across gaming, big tech, SaaS and logistics. Along the way, I realised I care most about products that have a real, positive impact on people's lives."
                             }
                         </p>
                         <p className={introParagraph}>

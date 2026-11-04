@@ -13,6 +13,7 @@ import { TerminalSession } from "@/components/work/terminal/session"
 export const metadata: Metadata = {
   title: "Human Redundancy Terminal - Diana Tofan",
   description: "A darkly funny terminal that answers one scary question: will AI replace my job?",
+  alternates: { canonical: "/work/human-redundancy-terminal" },
 }
 
 const TERMINAL = "https://dianatofan.github.io/risk-assessment-terminal"

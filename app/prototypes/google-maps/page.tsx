@@ -10,6 +10,7 @@ export const metadata: Metadata = {
     title: "Exploring Product Directions at Google - Diana Tofan",
     description:
         "Four React prototypes I built at Google for Search and Maps: the question behind each one, what I tried, and what happened after the review.",
+    alternates: { canonical: "/prototypes/google-maps" },
 }
 
 const meta = [

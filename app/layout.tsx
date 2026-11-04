@@ -9,7 +9,13 @@ export const metadata: Metadata = {
     title: "Diana Tofan",
     description:
         "I'm Diana, a design engineer untangling complex systems.",
-    metadataBase: new URL("https://dianatofan.net"),
+    // The bare domain 307s here (Vercel's apex-to-www redirect), so this must be
+    // the www host: metadataBase is what every relative OG/canonical URL resolves
+    // against, and resolving against a URL that just redirects defeats the point.
+    metadataBase: new URL("https://www.dianatofan.net"),
+    alternates: {
+        canonical: "/",
+    },
     icons: {
         // PNGs after the SVG for browsers and home screens that don't take SVG icons.
         icon: [
@@ -24,7 +30,7 @@ export const metadata: Metadata = {
         title: "Diana Tofan",
         description:
             "I'm Diana, a design engineer untangling complex systems.",
-        url: "https://dianatofan.net",
+        url: "https://www.dianatofan.net",
         siteName: "Diana Tofan",
         images: [
             {
@@ -52,7 +58,7 @@ const personJsonLd = {
     "@context": "https://schema.org",
     "@type": "Person",
     name: "Diana Tofan",
-    url: "https://dianatofan.net",
+    url: "https://www.dianatofan.net",
     jobTitle: "Design Engineer",
     worksFor: { "@type": "Organization", name: "Tactile Games" },
     address: { "@type": "PostalAddress", addressLocality: "Copenhagen", addressCountry: "DK" },

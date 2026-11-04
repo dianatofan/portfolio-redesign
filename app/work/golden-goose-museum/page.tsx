@@ -14,6 +14,7 @@ export const metadata: Metadata = {
   title: "Golden Goose Digital Museum - Diana Tofan",
   description:
     "A 3D museum of every pair of Golden Goose sneakers I own: spin a pair, then open its memories.",
+  alternates: { canonical: "/work/golden-goose-museum" },
 }
 
 const MUSEUM = "/golden-goose-museum/index.html"
