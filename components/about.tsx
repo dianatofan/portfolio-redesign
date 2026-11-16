@@ -113,8 +113,7 @@ export function About() {
                     Hi, I&apos;m Diana.
                 </h1>
                 <p className="mt-7 max-w-[640px] text-[clamp(20px,1.8vw,24px)] leading-[1.35] tracking-[-0.015em] text-pretty">
-                    Product designer at Tactile Games.{" "}
-                    <span className="text-ink-meta">Ex Google, Famly, Maersk.</span>
+                    Product designer & builder.
                 </p>
             </section>
 
