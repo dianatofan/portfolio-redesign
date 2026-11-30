@@ -1,4 +1,5 @@
 <title>How to Blackjack</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <script>
 // Applied before first paint so a remembered choice never flashes the other
 // theme first. No stored choice means "follow the system", same as the CSS.
@@ -87,7 +88,7 @@ body {
 .wrap {
   max-width: 620px;
   margin: 0 auto;
-  padding: 28px 20px 64px;
+  padding: 28px 20px calc(96px + env(safe-area-inset-bottom, 0px));
   display: flex;
   flex-direction: column;
   gap: 28px;
