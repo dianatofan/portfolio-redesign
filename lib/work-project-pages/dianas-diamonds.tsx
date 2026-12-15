@@ -111,9 +111,9 @@ const outcomes = [
   { title: "18 of 18 shipped", description: "Every prototype in the library made it into the real product" },
   { title: "2x faster handoff", description: "Developers start from the design, not from zero" },
   {
-    title: "Still running, two months later",
+    title: "Empowered team independence",
     description:
-      "PMs and support are still using it under the same name, making their own small tweaks independently. Bigger changes still go through a designer.",
+      "Two months after I left, PMs and support are still using it under the same name, making their own small tweaks independently. Bigger changes still go through a designer.",
   },
 ]
 
