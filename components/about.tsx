@@ -35,6 +35,11 @@ const tools = [
 
 const roles = [
     {
+        company: "3Shape",
+        role: "Product Designer",
+        note: "My most recent role, where I stepped into the dental domain, a highly regulated medical space where everything moves much slower. It sharpened how I navigate design systems and stakeholder complexity within a larger UX team, and pushed me to bring AI-assisted prototyping into a workflow that hadn't used it before.",
+    },
+    {
         company: "Tactile Games",
         role: "Product Designer",
         note: "This role strengthened my ability to design systems, not just features. I learned how internal tools clarity directly impacts team velocity, and how to align stakeholders around complex workflows without overcomplicating solutions.",
