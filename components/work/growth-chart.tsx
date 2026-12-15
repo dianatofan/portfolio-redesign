@@ -93,7 +93,7 @@ export function GrowthChart() {
                 viewBox={`0 0 ${W} ${H}`}
                 className="h-auto w-full touch-pan-y overflow-visible outline-none focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand"
                 role="img"
-                aria-label={`Prototypes in the library grew from 6 on 11 September to ${STEPS[last].total} on 16 October, with more designers adding to it next. Use the arrow keys to step through the days.`}
+                aria-label={`Prototypes in the library grew from 6 on 11 September to ${STEPS[last].total} on 16 October, the day I left Tactile. Next, stakeholders keep prototyping on their own. Use the arrow keys to step through the days.`}
                 tabIndex={0}
                 onPointerMove={onMove}
                 onPointerLeave={() => setActive(null)}
@@ -120,11 +120,16 @@ export function GrowthChart() {
                 ))}
 
                 <path d={PATH} fill="none" stroke="var(--ink)" strokeWidth="1.5" strokeLinejoin="round" />
+                {/* Where the real history ends: the day I left Tactile. */}
+                <line x1={lx} x2={lx} y1={T} y2={H - B} stroke="var(--ink-meta)" strokeDasharray="2 3" strokeWidth="1" />
+                <text x={lx} y={T - 14} textAnchor="middle" fontSize="11" fill="var(--ink-meta)">
+                    I left here
+                </text>
                 {/* What's next: dashed, from the latest count up to the right edge. */}
                 <line x1={lx} x2={W - R} y1={ly} y2={T} stroke="var(--brand)" strokeWidth="1.5" strokeDasharray="2 4" strokeLinecap="round" />
                 <circle cx={W - R} cy={T} r="3" fill="var(--brand)" />
                 <text x={W - R} y={T - 14} textAnchor="end" fontSize="12" fill="var(--brand)">
-                    Next: more designers adding to it
+                    Now: stakeholders prototyping on their own
                 </text>
 
                 {/* A wide transparent band so the whole plot area answers the pointer. */}
@@ -159,8 +164,8 @@ export function GrowthChart() {
                     <span className="text-ink">{step.names.join(", ")}</span>
                 ) : (
                     <>
-                        <span className="text-ink [counter-increment:fig] before:content-['Fig._'_counter(fig)]" /> — Prototypes in
-                        the library, from its git history.
+                        <span className="text-ink [counter-increment:fig] before:content-['Fig._'_counter(fig)]" /> — The
+                        library's growth, from its first prototypes to after I left the company.
                     </>
                 )}
             </figcaption>

@@ -1,6 +1,7 @@
 "use client"
 
 import { useEffect, useRef, useState, type ReactNode } from "react"
+import { MapPin } from "lucide-react"
 import { BmoTooltip } from "./about/bmo-tooltip"
 import { PortraitLoupe } from "./about/portrait-loupe"
 import { figCaption } from "@/components/work/caption"
@@ -117,8 +118,12 @@ export function About() {
                 <h1 className="mt-12 text-[clamp(44px,11vw,150px)] leading-[0.9] font-medium tracking-[-0.06em]">
                     Hi, I&apos;m Diana.
                 </h1>
-                <p className="mt-7 max-w-[640px] text-[clamp(20px,1.8vw,24px)] leading-[1.35] tracking-[-0.015em] text-pretty">
-                    Product designer & builder.
+                <p className="mt-7 flex max-w-[640px] items-center gap-2 text-[clamp(20px,1.8vw,24px)] leading-[1.35] tracking-[-0.015em] text-pretty">
+                    Design engineer,
+                    <span className="inline-flex items-center gap-1">
+                        <MapPin className="size-[1em]" aria-hidden="true" />
+                        RO/DK
+                    </span>
                 </p>
             </section>
 

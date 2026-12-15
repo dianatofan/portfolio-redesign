@@ -110,6 +110,11 @@ const lessons = [
 const outcomes = [
   { title: "18 of 18 shipped", description: "Every prototype in the library made it into the real product" },
   { title: "2x faster handoff", description: "Developers start from the design, not from zero" },
+  {
+    title: "Still running, two months later",
+    description:
+      "PMs and support are still using it under the same name, making their own small tweaks independently. Bigger changes still go through a designer.",
+  },
 ]
 
 // The numbers in the stat band under the title.
@@ -240,7 +245,7 @@ export const dianasDiamondsPage: WorkProjectPage = {
   meta: [
     { label: "Role", values: ["Lead Designer", "Design Engineer"] },
     { label: "Timeline", values: ["September–October 2026"] },
-    { label: "Used by", values: ["Designers, PMs, Frontenders"] },
+    { label: "Used by", values: ["Designers, PMs, Frontenders, Support"] },
     { label: "Skills", values: ["Prototyping with AI", "Design Ops", "Developer handoff"] },
   ],
   sections: [
@@ -250,7 +255,7 @@ export const dianasDiamondsPage: WorkProjectPage = {
     { id: "decisions", title: "Key tradeoffs" },
     { id: "impact", title: "Impact" },
     { id: "learned", title: "What I learned" },
-    { id: "next", title: "What's next" },
+    { id: "next", title: "What came next" },
   ],
   renderBeforeGate: () => (
     <>
@@ -263,7 +268,8 @@ export const dianasDiamondsPage: WorkProjectPage = {
           <P>
             At Tactile I build prototypes on our real source code, so developers can ship them. They were becoming a
             team asset with nowhere to live, so I proposed one library and built it. Past work stays findable, PMs
-            catch up in a minute, and developers start from the design, not from zero.
+            catch up in a minute, and developers start from the design, not from zero. Two months after I left
+            Tactile, the whole team is still using it under the same name.
           </P>
         </div>
       </section>
@@ -296,7 +302,7 @@ export const dianasDiamondsPage: WorkProjectPage = {
   ),
   renderAfterGate: () => (
     <>
-      <Section id="tool" title="The tool" wide>
+      <Section id="tool" wide>
         <div className={`${full} mt-6`}>
           <ProductTour label="Diana's Diamonds, screen by screen" slides={tourSlides} />
         </div>
@@ -367,7 +373,7 @@ export const dianasDiamondsPage: WorkProjectPage = {
         </div>
       </Section>
 
-      <Section id="next" title="What's next" wide>
+      <Section id="next" title="What came next" wide>
         <div className={`${full} pt-1`}>
           <GrowthChart />
         </div>
